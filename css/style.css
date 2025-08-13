@@ -1,0 +1,14 @@
+* {
+    text-align: center;
+}
+
+.subtitulos{
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+#tituloprincipal{
+    color: bisque;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 0cqh;
+}

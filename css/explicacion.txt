@@ -1,0 +1,8 @@
+CSS = Dar formato
+
+¿como integro css a mi pagina web?
+
+1. Atributo de una etiqueta
+    <p style="color:blue; text-aline:center"></p>
+2. Una etiqueta de mi pagina
+3. Un archivo externo css
